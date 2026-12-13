@@ -6,7 +6,7 @@ RUN pip install --no-cache-dir pdm
 
 COPY pyproject.toml pdm.lock ./
 
-RUN pdm install --prod --no-lock --no-editable
+RUN pdm install --prod --no-lock --no-editable --no-self
 
 COPY . .
 
