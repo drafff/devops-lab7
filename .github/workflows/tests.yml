@@ -24,7 +24,7 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install "pydantic>=2.14.4" "psycopg2-binary>=2.9.13" "pydantic-settings>=2.16.3" "SQLAlchemy>=2.1.9" "uvicorn>=0.55.0" "fastapi>=0.165.0" pytest httpx
+          pip install "pydantic>=2.14.4" "psycopg2-binary>=2.9.13" "psycopg[binary]" "pydantic-settings>=2.16.3" "SQLAlchemy>=2.1.9" "uvicorn>=0.55.0" "fastapi>=0.165.0" pytest httpx
 
       - name: Run all tests
         env:
